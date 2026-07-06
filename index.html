@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carl | Portfolio</title>
+  <meta name="description" content="Portfolio of Carl, a computer science student at Mount Kenya University with a focus on cybersecurity." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <header class="nav-wrap">
+    <nav class="glass-nav" aria-label="Primary">
+      <a class="brand" href="#home">Carl<span class="brand-dot">.</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="home" class="hero">
+      <p class="eyebrow reveal">Computer Science &middot; Mount Kenya University</p>
+      <h1 class="reveal delay-1">Building with curiosity,<br /><em>securing</em> what matters.</h1>
+      <p class="lede reveal delay-2">
+        I am Carl, a second-year computer science student fascinated by technology
+        and the field of cybersecurity, where I aim to specialise. I build clean,
+        purposeful web experiences along the way.
+      </p>
+      <div class="hero-actions reveal delay-3">
+        <a class="btn btn-solid" href="#projects">View Projects</a>
+        <a class="btn btn-ghost" href="#contact">Get in Touch</a>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">Selected Work</p>
+        <h2>Projects</h2>
+        <p class="section-sub">Live products I have designed and shipped. Select a card to visit the site.</p>
+      </div>
+
+      <div class="cards">
+
+        <article class="card reveal">
+          <a class="card-link" href="https://amazing-angels.web.app" target="_blank" rel="noopener noreferrer" aria-label="Visit Amazing Angels live site"></a>
+          <div class="card-media">
+            <img src="assets/amazing-angels.png" alt="Screenshot of the Amazing Angels care home website" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>Amazing Angels</h3>
+            <p>
+              A care home web application where families register residents, browse
+              rooms, and choose the dedicated nurse who walks the journey with them.
+            </p>
+            <ul class="tags">
+              <li>Firebase Hosting</li>
+              <li>Firestore</li>
+              <li>Cloud Functions</li>
+            </ul>
+            <div class="card-foot">
+              <span class="visit-hint">
+                Visit live site
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+              </span>
+              <div class="repo-links">
+                <a href="https://github.com/carllllll" target="_blank" rel="noopener noreferrer" title="GitHub profile">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.55v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.34.96.1-.75.4-1.26.72-1.55-2.55-.29-5.23-1.28-5.23-5.69 0-1.25.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.19-1.49 3.15-1.18 3.15-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.84 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.35.77 1.04.77 2.1v3.11c0 .3.21.66.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal delay-1">
+          <a class="card-link" href="https://bucketliststaycations.netlify.app" target="_blank" rel="noopener noreferrer" aria-label="Visit Bucketlist Staycations live site"></a>
+          <div class="card-media">
+            <img src="assets/bucketlist-staycations.png" alt="Screenshot of the Bucketlist Staycations booking website" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>Bucketlist Staycations</h3>
+            <p>
+              A staycation booking platform for handpicked stays across Kenya, with
+              live listings, reviews, and bookings served by a dedicated REST backend.
+            </p>
+            <ul class="tags">
+              <li>JavaScript</li>
+              <li>Netlify</li>
+              <li>Node on Render</li>
+            </ul>
+            <div class="card-foot">
+              <span class="visit-hint">
+                Visit live site
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+              </span>
+              <div class="repo-links">
+                <a href="https://github.com/carllllll/bucketlist-frontend" target="_blank" rel="noopener noreferrer" title="Frontend repository">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.55v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.34.96.1-.75.4-1.26.72-1.55-2.55-.29-5.23-1.28-5.23-5.69 0-1.25.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.19-1.49 3.15-1.18 3.15-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.84 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.35.77 1.04.77 2.1v3.11c0 .3.21.66.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                  Frontend
+                </a>
+                <a href="https://github.com/carllllll/bucketlist-backend" target="_blank" rel="noopener noreferrer" title="Backend repository">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.55v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.34.96.1-.75.4-1.26.72-1.55-2.55-.29-5.23-1.28-5.23-5.69 0-1.25.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.19-1.49 3.15-1.18 3.15-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.84 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.35.77 1.04.77 2.1v3.11c0 .3.21.66.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                  Backend
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">Beyond the Code</p>
+        <h2>About Me</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I am a second-year university student at Mount Kenya University studying
+            computer science. I am fascinated with tech and the improvements made in
+            the field, most notably cybersecurity, which is the area within the broad
+            field that I aim to specialise in later in my studies.
+          </p>
+          <p>
+            Beyond my studies I take an interest in football and Formula 1, as well as
+            chess, which I love and play often to relax my mind and sharpen my
+            thinking skills.
+          </p>
+          <p>
+            I am also a Christian, fellowshipping at Mamlaka Hill Chapel Ruaka.
+          </p>
+        </div>
+        <aside class="about-facts glass-panel reveal delay-1">
+          <h3>Quick Facts</h3>
+          <ul>
+            <li><span>Studying</span>Computer Science, Mount Kenya University</li>
+            <li><span>Focus</span>Cybersecurity</li>
+            <li><span>Interests</span>Football, Formula 1, Chess</li>
+            <li><span>Fellowship</span>Mamlaka Hill Chapel Ruaka</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">Let's Talk</p>
+        <h2>Contact</h2>
+        <p class="section-sub">Open to collaboration, internships, and good conversation.</p>
+      </div>
+
+      <div class="contact-panel glass-panel reveal">
+        <a class="contact-item" href="mailto:carlllmugo@gmail.com">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">carlllmugo@gmail.com</span>
+        </a>
+        <a class="contact-item" href="https://wa.me/254792019799?text=Hi%20Carl%2C%20I%20found%20you%20through%20your%20portfolio." target="_blank" rel="noopener noreferrer">
+          <span class="contact-label">WhatsApp</span>
+          <span class="contact-value">0792 019 799</span>
+        </a>
+        <a class="contact-item" href="https://instagram.com/carlll.lll" target="_blank" rel="noopener noreferrer">
+          <span class="contact-label">Instagram</span>
+          <span class="contact-value">@carlll.lll</span>
+        </a>
+        <a class="contact-item" href="https://github.com/carllllll" target="_blank" rel="noopener noreferrer">
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">github.com/carllllll</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Carl. Designed with intent.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
